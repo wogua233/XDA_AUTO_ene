@@ -1,0 +1,5 @@
+Assembly_Center_X: 96.249105
+Assembly_Center_Y: 98.544807
+Assembly_Center_Z: 26.748622
+BoundingBox_A (X_width): 120.459000
+BoundingBox_B (Y_width): 51.151000

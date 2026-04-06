@@ -1,0 +1,20 @@
+REMARK   1 File created by GaussView 6.0.16
+HETATM    1  C           0      -2.945   1.983   0.000                       C
+HETATM    2  C           0      -2.241   3.188   0.164                       C
+HETATM    3  C           0      -4.343   1.986  -0.092                       C
+HETATM    4  C           0      -2.954   4.383   0.235                       C
+HETATM    5  H           0      -1.157   3.179   0.242                       H
+HETATM    6  C           0      -5.038   3.200  -0.036                       C
+HETATM    7  H           0      -4.877   1.046  -0.210                       H
+HETATM    8  C           0      -4.342   4.410   0.128                       C
+HETATM    9  H           0      -4.898   5.343   0.177                       H
+HETATM   10  C           0      -6.523   3.257  -0.126                       C
+HETATM   11  O           0      -7.126   4.349  -0.158                       O
+HETATM   12  O           0      -7.123   2.083  -0.161                       O
+HETATM   13  H           0      -8.157   2.193  -0.173                       H
+HETATM   14 Br           0      -1.995   6.029   0.509                      Br
+HETATM   15  C           0      -2.215   0.687  -0.058                       C
+HETATM   16  O           0      -0.891   0.798  -0.078                       O
+HETATM   17  O           0      -2.819  -0.400  -0.081                       O
+HETATM   18  H           0      -0.488  -0.144  -0.090                       H
+END
